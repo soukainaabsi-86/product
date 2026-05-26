@@ -1,0 +1,37 @@
+function searchProducts() {
+    let input = document.getElementById("searchBox").value.toLowerCase();
+    let products = document.querySelectorAll(".product-card");
+
+    products.forEach(product => {
+        let title = product.querySelector(".product-title").innerText.toLowerCase();
+        product.style.display = title.includes(input) ? "block" : "none";
+    });
+}
+app.post('/charge', async (req, res) => {
+    const { token, amount } = req.body;
+    const charge = await stripe.charges.create({
+        amount,
+        currency: "usd",
+        source: token,
+        description: "SuperHalal Store Order"
+    });
+    res.send(charge);
+});
+
+let cart = [];
+
+function addToCart(products, price) {
+    cart.push({ name: products, price: price });
+    updateCartUI();
+}
+
+function updateCartUI() {
+    let cartContainer = document.getElementById("cart-items");
+    cartContainer.innerHTML = ""; // Clear old items
+
+    cart.forEach(item => {
+        let div = document.createElement("div");
+        div.innerHTML = `${item.name} - $${item.price}`;
+        cartContainer.appendChild(div);
+    });
+}

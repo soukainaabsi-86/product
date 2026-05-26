@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Student's soukaina absi, Today's 05/2025 -->
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="css/style.css">
+	<title>Halal Store</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	 <script src="https://checkout.stripe.com/checkout.js"></script>
+	
+</head>
+
+<body>
+   
+	<div id="container">
+
+	<!-- Use the header area for the website name or logo -->
+	<header>
+	<img src="image/logo.svg" alt="Food Bank Logo">
+	<p>Halal Store</p>	
+	</header>
+	
+	<!-- Use the nav area to add hyperlinks to other pages within the website -->
+	<nav>
+		
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="product.html">Products</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="security.html">Web Security</a>
+
+	
+	</nav>
+
+
+	<!-- Use the main area to add the main content of the webpage -->
+	<main>	
+		<h2>🏠 Welcome to SuperHalal!</h2>
+<p>Your trusted source for fresh, high-quality halal products and student-friendly deals!
+	 Whether you're looking for halal groceries,
+ healthy meal options, or budget-friendly shopping, you've come to the right place.	</p>
+ <h2>📌 Why Choose SuperHalal?</h2>
+<p>✅ Certified Halal Products – Guaranteed purity and freshness. ✅ Exclusive Student Discounts – Because saving money matters! ✅ Fast & Reliable Delivery – Get your essentials hassle-free.
+	 ✅ Lifestyle Tips & Recipes – Explore nutritious halal meal ideas.
+
+💡 Join thousands of satisfied customers embracing halal-conscious living!</p>
+<h2>🛍 Featured Categories</h2>
+<p>🍖 Fresh Meat & Poultry – 100% halal-certified selections.
+	 🥗 Organic & Healthy Foods – Stay fit while enjoying halal goodness.
+	  🍬 Snacks & Beverages – Sweet & savory treats for every craving.
+	   💡 Special Deals & Limited Offers – Save more with exclusive discounts!</p>
+
+	   <video width="560" height="315" controls>
+    <source src="videos/watermark (1).MOV" type="video/mp4">
+    
+</video>
+
+	</main>
+
+	<!-- Use the footer area to add webpage footer content -->
+	<footer>
+		<p>&copy; Copyright 2025. All Rights Reserved.</p>
+		<p><a href="mailto:new@food.net">storehalal@food.net</a></p>
+		
+<p>Call and place your order!
+(1) 612 20 36 59</p>
+
+<p>Follow us
+Instagram Facebook Youtube Twitter</p>
+<form action="/charge" method="post">
+    <script src="https://checkout.stripe.com/checkout.js" 
+        class="stripe-button"
+        data-key="your-publishable-key"
+        data-amount="5000"
+        data-name="SuperHalal Store"
+        data-description="Order Payment"
+        data-image="your-logo.png"
+        data-locale="auto">
+    </script>
+	<style>
+
+.mobile { display: none; }
+.desktop { display: inline-block; }
+
+@media screen and (max-width: 768px) {
+    .mobile { display: block; } /* Show mobile */
+    .desktop { display: none; } /* Hide desktop */
+}
+
+</style>
+    
+
+</form>
+
+	</footer>
+
+	</div>
+	
+</body>
+</html>

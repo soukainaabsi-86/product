@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Student's soukaina absi, Today's 05/2025 -->
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="css/style.css">
+	<title>Halal Store</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	 <script src="https://checkout.stripe.com/checkout.js"></script>
+	
+</head>
+
+<body>
+
+	<div id="container">
+
+	<!-- Use the header area for the website name or logo -->
+	<header>
+	<img src="image/logo.svg" alt="Food Bank Logo">
+	<p>Halal Store</p>	
+	</header>
+	
+	<!-- Use the nav area to add hyperlinks to other pages within the website -->
+	<nav>
+		
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="product.html">Products</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="security.html">Web Security</a>
+
+	</nav>
+	<div id="main">
+	             <main>
+                   <div class="text-box">
+
+                           <h2>📞 Contact Us</h2>
+                    <p>📍 Calgary</p>
+<p>📌 Address: Halal store 243 covemeadow ne  📌 Calgary, Country: Canada</p>
+
+<p>✉ Get in Touch</p>
+<p>📧 Email: [halalstore@food.com] 📞 Phone: [+3047000432]</p>
+
+<p>📲 Social Media</p>
+<p>🔗 Instagram: [@halalstore] 🔗 Facebook: [facebook.com/halalstore] 🔗 Twitter: <div @Halalstore=""></div></p>
+                    
+                    
+                     </div>
+					 <form action="contact.php" method="POST">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" required>
+
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" required>
+
+    <label for="message">Message:</label>
+    <textarea id="message" name="message" rows="5" required></textarea>
+
+    <button type="submit">Send Message</button>
+</form>
+
+		           
+                 </main>	
+
+	<!-- Use the main area to add the main content of the webpage -->
+	<main>		
+	</main>
+
+	<!-- Use the footer area to add webpage footer content -->
+	<footer>
+		<p>&copy; Copyright 2025. All Rights Reserved.</p>
+		<p><a href="mailto:new@food.net">storehalal@food.net</a></p>
+		<p>Call and place your order!
+(1) 612 20 36 59</p>
+
+<p>Follow us
+Instagram Facebook Youtube Twitter</p>
+<form action="/charge" method="post">
+    <script src="https://checkout.stripe.com/checkout.js" 
+        class="stripe-button"
+        data-key="your-publishable-key"
+        data-amount="5000"
+        data-name="SuperHalal Store"
+        data-description="Order Payment"
+        data-image="your-logo.png"
+        data-locale="auto">
+    </script>
+	<style>
+.mobile { display: none; }
+.desktop { display: inline-block; }
+
+@media screen and (max-width: 768px) {
+    .mobile { display: block; } /* Show mobile */
+    .desktop { display: none; } /* Hide desktop */
+}
+</style>
+
+</form>
+
+	</footer>
+
+	</div>
+	
+</body>
+</html>

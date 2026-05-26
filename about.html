@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Student's soukaina absi, Today's 05/2025 -->
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="css/style.css">
+	<title>Halal Store</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	 <script src="https://checkout.stripe.com/checkout.js"></script>
+	
+	
+</head>
+
+<body>
+
+	<div id="container">
+
+	<!-- Use the header area for the website name or logo -->
+	<header>
+	<img src="image/logo.svg" alt=" halal store">
+	<p>Halal Store</p>	
+	</header>
+	
+	<!-- Use the nav area to add hyperlinks to other pages within the website -->
+	<nav>
+		
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="product.html">Products</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="security.html">Web Security</a>
+
+	</nav>
+
+	<!-- Use the main area to add the main content of the webpage -->
+	
+		<div id="main">
+	             <main>
+                   <div class="text-box">
+		              <h2>🛍 About SuperHalal Store</h2>
+<p>Welcome to SuperHalal, your trusted destination for high-quality halal products! 
+We are committed to providing authentic,
+ certified halal food that meets the highest standards of purity and taste.</p>
+					  <h2>🌟 Our Mission</h2>
+                    <p>At SuperHalal, we believe in: ✅ Quality & Authenticity 
+						– Every product is carefully selected and halal-certified. ✅ Convenience for Customers – Easy online shopping with fast delivery. ✅ Affordable Pricing – Making halal food accessible to everyone.
+						 ✅ Community & Culture – Supporting a halal-conscious lifestyle..</p>
+                           <h2>🏠 SuperHalal – Your Halal Lifestyle Hub </h2>
+                    <p>Welcome to SuperHalal, where convenience meets quality. 
+						Whether you're a student searching for nutritious halal meals, exclusive discounts, or helpful lifestyle guides, you’re in the right place!
+
+✨ Why SuperHalal
+✅ Certified Halal Products – 
+High-quality essentials for every need. ✅ Student Perks – Budget-friendly shopping & discounts. ✅ Educational Hub – Guides on nutrition, budgeting, and productivity.
+ ✅ Optimized for Mobile, Tablet & Desktop – A seamless browsing experience anywhere.</p>
+                    <p>🌟 Join thousands of students embracing a smart, halal-friendly lifestyle!
+
+🔗 Quick Links
+🛍 [Shop Halal Essentials] 📚 
+[Read Lifestyle Guides] 💡 [Explore Student Discounts] 📧 [Sign Up for Exclusive Offers]</p>
+                    
+                     </div>
+		           
+                 </main>	
+	
+
+	<!-- Use the footer area to add webpage footer content -->
+	<footer>
+		<p>&copy; Copyright 2025. All Rights Reserved.</p>
+		<p><a href="mailto:new@food.net">storehalal@food.net</a></p>
+		<p>Call and place your order!
+(1) 612 20 36 59</p>
+
+<p>Follow us
+Instagram Facebook Youtube Twitter</p>
+
+<style>
+.mobile { display: none; }
+.desktop { display: inline-block; }
+
+@media screen and (max-width: 768px) {
+    .mobile { display: block; } /* Show mobile */
+    .desktop { display: none; } /* Hide desktop */
+}
+</style>
+
+
+<form action="/charge" method="post">
+    <script src="https://checkout.stripe.com/checkout.js" 
+        class="stripe-button"
+        data-key="your-publishable-key"
+        data-amount="5000"
+        data-name="SuperHalal Store"
+        data-description="Order Payment"
+        data-image="your-logo.png"
+        data-locale="auto">
+    </script>
+</form>
+
+	</footer>
+
+	</div>
+	
+</body>
+</html>

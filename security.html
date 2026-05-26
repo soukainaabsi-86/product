@@ -1,0 +1,67 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Web Security</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="script.js" defer></script>
+  
+
+<body>
+
+	<div id="container">
+
+	<!-- Use the header area for the website name or logo -->
+	<header>
+	<img src="image/logo.svg" alt="Food Bank Logo">
+	<p>Halal Store</p>	
+	</header>
+	
+</head>
+<body onload="displaySecurityInfo()">
+  <nav>
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="product.html">Products</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="security.html">Web Security</a> |
+  </nav>
+  <h1>Web Security Awareness</h1>
+  <p>This page shows how much information your browser can reveal.</p>
+  <ul id="securityInfo"></ul>
+
+  <h2>Stay Safe Online</h2>
+  <p>Here are useful resources for learning safe web practices:</p>
+  <ul>
+    <li><a href="https://consumer.ftc.gov/articles/protecting-your-privacy-online" target="_blank">FTC - Protecting Your Privacy Online</a></li>
+    <li><a href="https://www.cisa.gov/secure-our-world" target="_blank">CISA - Secure Our World</a></li>
+    <li><a href="https://owasp.org/Top10/" target="_blank">OWASP Top 10 Security Risks</a></li>
+  </ul>
+
+  <script>
+    function displaySecurityInfo() {
+      const info = {
+        userAgent: navigator.userAgent,
+        platform: navigator.platform,
+        language: navigator.language,
+        online: navigator.onLine,
+        cookieEnabled: navigator.cookieEnabled,
+        hardwareConcurrency: navigator.hardwareConcurrency,
+        deviceMemory: navigator.deviceMemory,
+        screenWidth: screen.width,
+        screenHeight: screen.height,
+        pixelRatio: window.devicePixelRatio,
+        locationHref: location.href,
+        timezone: Intl.DateTimeFormat().resolvedOptions().timeZone
+      };
+      const list = document.getElementById("securityInfo");
+      for (let key in info) {
+        const li = document.createElement("li");
+        li.textContent = key + ": " + info[key];
+        list.appendChild(li);
+      }
+    }
+  </script>
+</body>
+</html>

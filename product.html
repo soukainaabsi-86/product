@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<!-- This website template was created by: Student's soukaina absi, Today's 05/2025 -->
+<html lang="en">
+<head>
+	<link rel="stylesheet" href="css/style.css">
+	<title>Halal Store</title>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+    <script src="https://checkout.stripe.com/checkout.js"></script>
+    
+    
+
+
+<body>
+
+	<div id="container">
+
+	<!-- Use the header area for the website name or logo -->
+	<header>
+	<img src="image/logo.svg" alt="Food Bank Logo">
+	<p>Halal Store</p>	
+	</header>
+	
+	<!-- Use the nav area to add hyperlinks to other pages within the website -->
+	<nav>
+		
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="product.html">Products</a> |
+    <a href="contact.html">Contact</a> |
+    <a href="security.html">Web Security</a>
+
+	</nav>
+<input type="text" id="searchBox" placeholder="Search for halal products..." onkeyup="searchProducts()">
+
+    <div class="product-container">
+    <div class="product-card">
+        <img src="image/Besos-fresa.jpg" alt="Besos Fresa" class="product-image">
+        <h3>Besos Fresa</h3>
+        <p>$10.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/Cola.jpg" alt="Cola Drink" class="product-image">
+        <h3>Cola Drink</h3>
+        <p>$4.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/dat.jpg" alt="date" class="product-image">
+        <h3>Date</h3>
+        <p>$10.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/dari.png" alt="dari" class="product-image">
+        <h3>Dari</h3>
+        <p>$4.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/tria.jpg" alt="tria" class="product-image">
+        <h3>Tria</h3>
+        <p>$7.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/rice.jpg" alt="rice" class="product-image">
+        <h3>Rice</h3>
+        <p>$4.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/knor.jpg" alt="knor" class="product-image">
+        <h3>Knor</h3>
+        <p>$8.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/falafel.jpg" alt="falafel" class="product-image">
+        <h3>Falafel</h3>
+        <p>$12.99</p>
+        <button>Add to Cart</button>
+    </div>
+
+    <div class="product-card">
+        <img src="image/sweet.jpg" alt="sweet" class="product-image">
+        <h3>Sweet</h3>
+        <p>$6.99</p>
+        <button>Add to Cart</button>
+    </div>
+    
+    <div id="cart-items">
+    <!-- Items will be added here dynamically -->
+</div>
+
+</div>
+
+
+	
+
+	
+	
+</body>
+</html><script src="script.js" defer></script>
+</head>
+<body onload="initPage()">
+  <header class="header">
+    <h1>Products & Cart</h1>
+    <p class="muted">Add products, adjust quantities, and see totals. Cart is saved in your browser.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>Add a Product</h2>
+      <form id="productForm" onsubmit="event.preventDefault(); addToCartFromForm();">
+        <label>Product Name
+          <input id="prodName" placeholder="e.g., Falafel Wrap" required maxlength="60">
+        </label>
+        <div class="grid2">
+          <label>Price
+            <input id="price" type="number" step="0.01" min="0" placeholder="e.g., 9.99" required>
+          </label>
+          <label>Quantity
+            <input id="quantity" type="number" min="1" step="1" value="1" required>
+          </label>
+        </div>
+        <div class="actions">
+          <button type="submit">Add to Cart</button>
+          <button type="button" class="outline" onclick="calculateTotal()">Quick Total</button>
+        </div>
+        <p id="quickTotal" class="muted"></p>
+      </form>
+    </section>
+
+    <section class="card">
+      <h2>Your Cart</h2>
+      <div class="cart-wrap">
+        <table class="cart" aria-describedby="cartTotals">
+          <thead>
+            <tr><th>Item</th><th>Price</th><th>Qty</th><th>Total</th><th>Actions</th></tr>
+          </thead>
+          <tbody id="cartBody">
+            <tr><td colspan="5" class="muted">Cart is empty.</td></tr>
+          </tbody>
+        </table>
+        <div id="cartTotals" class="totals">
+          <p><strong>Subtotal:</strong> <span id="subtotal">$0.00</span></p>
+          <p><strong>Tax (8%):</strong> <span id="tax">$0.00</span></p>
+          <p><strong>Grand Total:</strong> <span id="grandTotal">$0.00</span></p>
+        </div>
+      </div>
+      <div class="actions">
+        <button type="button" class="danger outline" onclick="clearCart()">Clear Cart</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <small>&copy; <span id="year"></span> Your Project</small>
+    <!-- Use the footer area to add webpage footer content -->
+	<footer>
+		<p>&copy; Copyright 2025. All Rights Reserved.</p>
+		<p><a href="mailto:new@food.net">storehalal@food.net</a></p>
+        <p>Call and place your order!
+(1) 612 20 36 59</p>
+
+<p>Follow us
+Instagram Facebook Youtube Twitter</p>
+<form action="/charge" method="post">
+    <script src="https://checkout.stripe.com/checkout.js" 
+        class="stripe-button"
+        data-key="your-publishable-key"
+        data-amount="5000"
+        data-name="SuperHalal Store"
+        data-description="Order Payment"
+        data-image="your-logo.png"
+        data-locale="auto">
+    </script>
+    <style>
+.mobile { display: none; }
+.desktop { display: inline-block; }
+
+@media screen and (max-width: 768px) {
+    .mobile { display: block; } /* Show mobile */
+    .desktop { display: none; } /* Hide desktop */
+}
+</style>
+
+
+</form>
+
+	</footer>
+
+	</div>
+   
+  </footer>
+</body>
+</html>
